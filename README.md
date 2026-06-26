@@ -1,70 +1,72 @@
-# Getting Started with Create React App
+# ⚛️ React Frontend — Spring Boot RESTful API
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+<div align="center">
 
-## Available Scripts
+<img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+<img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
 
-In the project directory, you can run:
+**Interface de usuário dinâmica e responsiva consumindo uma API RESTful corporativa em Java/Spring Boot.**
 
-### `npm start`
+</div>
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+---
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+## 📌 Sobre o Projeto
 
-### `npm test`
+Este repositório contém a aplicação client-side (Frontend) desenvolvida em **React**. Ele foi projetado para consumir e interagir com o ecossistema do nosso repositório backend: [rest-spring-boot-java](https://github.com/Arthur9288/rest-spring-boot-java).
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+O frontend integra-se perfeitamente com a API Java, oferecendo uma experiência de usuário fluida e utilizando as melhores práticas do desenvolvimento moderno de interfaces.
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## ✨ Destaques do Projeto
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+| Categoria | Tecnologias e Práticas |
+|---|---|
+| 🔐 **Segurança** | Integração com JWT (JSON Web Token) via Spring Security |
+| 🚀 **Roteamento** | Navegação SPA (Single Page Application) com React Router DOM |
+| 📡 **Conectividade** | Consumo de APIs RESTful estruturado via Axios |
+| 🐳 **DevOps** | Aplicação empacotada em imagem Docker ultraleve (Node.js Alpine) |
+| 🎨 **UI/UX** | Design responsivo, moderno e focado na usabilidade |
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+---
 
-### `npm run eject`
+## 🚀 Como Executar a Stack Completa (Fullstack)
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+Para facilitar a avaliação técnica e o desenvolvimento local, este repositório conta com um arquivo de orquestração Docker completo (`docker-compose-full.yml`). 
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+**Com apenas um comando, você sobe o Banco de Dados (MySQL), a API Backend (Java) e este Frontend (React).**
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+### Pré-requisito: apenas Docker instalado
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+1. Faça o clone deste repositório:
+   ```bash
+   git clone https://github.com/Arthur9288/rest-with-spring-boot-and-java-frontend.git
+   cd rest-with-spring-boot-and-java-frontend
+   ```
 
-## Learn More
+2. Execute o arquivo de orquestração fullstack:
+   ```bash
+   docker compose -f docker-compose-full.yml up -d
+   ```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+O Docker Compose irá baixar e iniciar toda a stack de produção localmente, extraindo as imagens oficiais direto do Docker Hub.
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+---
 
-### Code Splitting
+## 🌐 Acesso & Autenticação
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Após os containers iniciarem:
 
-### Analyzing the Bundle Size
+| Serviço | URL |
+|---|---|
+| ⚛️ Frontend (React) | [http://localhost:3000](http://localhost:3000) |
+| 🌍 API Root (Backend) | [http://localhost:8080](http://localhost:8080) |
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+Para acessar a interface, utilize o usuário inicial configurado automaticamente pelo sistema:
+* **Usuário:** `arthur`
+* **Senha:** `admin123`
 
-### Making a Progressive Web App
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+*Desenvolvido e configurado com foco em boas práticas de engenharia de software e DevOps.*
