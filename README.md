@@ -1,4 +1,4 @@
-# ⚛️ React Frontend — Spring Boot RESTful API
+# React Frontend — Spring Boot RESTful API
 
 <div align="center">
 
